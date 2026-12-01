@@ -1,7 +1,7 @@
 # Who is in the Image?
 
 **Benchmarking Any Identity Anonymization in Multimodal Large Language Models**  
-Simone Caldarella · Matteo Farina · Massimiliano Mancini · Elisa Ricci · Rahaf Aljundi  
+Simone Caldarella · Matteo Farina · Rahaf Aljundi · Elisa Ricci · Massimiliano Mancini  
 **WACV 2027 — Dataset Track**
 
 [Paper](docs/assets/who-is-in-the-image.pdf) · **Dataset: [Hugging Face](https://huggingface.co/datasets/s1m0neee/TUTUS)** · arXiv: forthcoming
@@ -283,7 +283,7 @@ docs/                        # Standalone project page and paper figures
 ```bibtex
 @inproceedings{caldarella2027who,
   title     = {Who is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models},
-  author    = {Caldarella, Simone and Farina, Matteo and Mancini, Massimiliano and Ricci, Elisa and Aljundi, Rahaf},
+  author    = {Caldarella, Simone and Farina, Matteo and Aljundi, Rahaf and Ricci, Elisa and Mancini, Massimiliano},
   booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
   year      = {2027}
 }
